@@ -7,30 +7,41 @@
 <meta name="description" content="Awards and honors, invited talks, editorial assignments, and professional service of Dr. Jitendra Kumar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="profile.css">
 </head>
-<body>
-
-<nav class="site-nav">
-  <div class="wrap">
-    <a class="brand-block" href="index.html">
-      <span class="brand-name">Dr. Jitendra Kumar</span>
-      <span class="brand-tag">Machine Learning Enthusiast</span>
-    </a>
-    <ul class="nav-links">
-      <li><a  href="index.html">Home</a></li>
-      <li><a  href="teaching.html">Teaching</a></li>
-      <li><a class="active" href="services.html">Services</a></li>
-      <li><a  href="news.html">News</a></li>
-      <li><a  href="publications.html">Publications</a></li>
-      <li><a  href="students-current.html">Students</a></li>
-      <li><a  href="resources.html">Resources</a></li>
-    </ul>
-    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+<body class="profile pf-inner">
+<div class="pf-shell">
+<aside class="pf-side">
+  <a href="index.html" aria-label="Home"><img class="pf-photo" src="assets/profile.jpeg" alt="Dr. Jitendra Kumar"></a>
+  <div>
+    <div class="pf-name"><a href="index.html">Dr. Jitendra Kumar</a></div>
+    <div class="pf-role">Assistant Professor (Computer Applications)</div>
+    <div class="pf-affil">Department of Mathematics, Bioinformatics &amp; Computer Applications<br>Maulana Azad National Institute of Technology Bhopal, India</div>
   </div>
-</nav>
-
+  <a class="pf-cv" href="assets/CV_Jitendra_Kumar.pdf" target="_blank" rel="noopener">Download CV</a>
+  <ul class="pf-links">
+    <li><a href="mailto:jitendrak@manit.ac.in">jitendrak@manit.ac.in</a></li>
+    <li><a href="https://scholar.google.co.in/citations?user=-fEn1ToAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0000-0002-2938-6432" target="_blank" rel="noopener">ORCID</a></li>
+    <li><a href="https://www.webofscience.com/wos/author/record/A-3220-2016" target="_blank" rel="noopener">Web of Science / ResearcherID</a></li>
+    <li><a href="https://www.researchgate.net/profile/Jitendra_Kumar139" target="_blank" rel="noopener">ResearchGate</a></li>
+    <li><a href="https://manit.irins.org/profile/149427" target="_blank" rel="noopener">IRINS</a></li>
+  </ul>
+</aside>
+<div>
+  <nav class="pf-nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="publications.html">Publications</a>
+    <a href="students-current.html">Students</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="services.html" aria-current="page">Service</a>
+    <a href="news.html">News</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+<main>
 <header class="page-hero">
   <div class="wrap">
     <div class="eyebrow">Honors &amp; Service</div>
@@ -59,18 +70,10 @@
     </div>
   </div>
 </section>
-
-<footer>
-  <div class="wrap footer-wrap">
-    <div class="footer-links">
-      <a href="experience.html">Full Timeline</a>
-      <a href="contact.html">Contact</a>
-      <a href="assets/CV_Jitendra_Kumar.pdf" target="_blank" rel="noopener">Download CV</a>
-    </div>
-    <div class="footer-copy">© 2026 Jitendra Kumar. Built with care — hosted on GitHub Pages.</div>
-  </div>
-</footer>
-
+</main>
+</div>
+</div>
+<footer class="pf-foot"><div><span>&copy; 2026 Dr. Jitendra Kumar</span><a href="experience.html">Career timeline</a></div></footer>
 <script src="vendor/xlsx.full.min.js"></script>
 <script src="script.js"></script>
 </body>
